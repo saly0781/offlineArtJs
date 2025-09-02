@@ -1965,12 +1965,4 @@ async function initializeApp(optionData) {
 // This is just an example structure for `optionData`.
 // You would provide the actual `episodeId` and `episodes` array.
 console.log(" ✅✅✅✅✅✅ OFFLINE VIDEO  ✅✅✅✅✅✅✅✅✅");
-initializeApp({
-    "episodeId": "${widget.episodeId}",
-    "episodes": JSON.parse("$escapedEpisodesJson"),
-    "userId": "1441537e-ef35-4ca8-b9df-6ddbd7b5678c",
-    "deviceType": "IOS",
-    "language": "en", // or "rn"
-    "device": "web", // or "mobile"
-});
 // destroyApp();
