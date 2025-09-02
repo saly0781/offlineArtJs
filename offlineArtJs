@@ -1964,7 +1964,7 @@ async function initializeApp(optionData) {
 // --- Example of how to start the application (Updated) ---
 // This is just an example structure for `optionData`.
 // You would provide the actual `episodeId` and `episodes` array.
-
+console.log(" ✅✅✅✅✅✅ OFFLINE VIDEO  ✅✅✅✅✅✅✅✅✅");
 initializeApp({
     "episodeId": "${widget.episodeId}",
     "episodes": JSON.parse("$escapedEpisodesJson"),
